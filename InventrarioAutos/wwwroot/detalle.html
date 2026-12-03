@@ -1,0 +1,36 @@
+﻿
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detalles del Auto</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+    <header class="encabezado">
+        <h1>🚗 Inventario de Autos</h1>
+        <p>Detalles del vehículo seleccionado</p>
+    </header>
+
+    <nav class="navegacion">
+        <a href="index.html">Inventario</a>
+        <a href="formulario.html">Registrar Auto</a>
+        <a href="confirmacion.html">Historial</a>
+    </nav>
+
+    <main class="contenedor">
+        <h2>Información del vehículo</h2>
+
+        <div id="cargando" class="mensaje">Cargando información...</div>
+        <div id="mensaje" role="status" aria-live="polite"></div>
+        <section id="detalleAuto" class="tarjeta"></section>
+
+        <br>
+        <a href="index.html" class="boton">Volver al inventario</a>
+    </main>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
